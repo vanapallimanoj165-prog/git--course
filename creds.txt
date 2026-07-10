@@ -1,2 +1,0 @@
-username=manoj02
-password=mv02

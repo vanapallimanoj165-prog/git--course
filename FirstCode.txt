@@ -2,4 +2,4 @@ hello world !!!!
 take input from user
 add the values
 
-submit data to the database
+submit data to database
