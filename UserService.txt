@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 Get user data...
 process the data
+=======
+get the user data....
+processing data
+>>>>>>> a9734f6 (processing data)
