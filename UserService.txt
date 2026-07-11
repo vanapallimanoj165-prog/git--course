@@ -6,3 +6,6 @@ get the user data....
 processing data
 >>>>>>> a9734f6 (processing data)
 hii this the another change...
+
+
+create an avatar for user
